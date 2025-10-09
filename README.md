@@ -5,50 +5,36 @@ Key DAX Measures
 Performance KPIs
 
 Total Revenue = SUM('Sales'[Revenue])
-Total Profit = SUM('Sales'[Profit])
 Total Units Sold = SUM('Sales'[Units_Sold])
 Avg Selling Price = DIVIDE([Total Revenue], [Total Units Sold])
-Profit Margin % = DIVIDE([Total Profit], [Total Revenue]) * 100
+
 
 
 📈 Power BI Report Pages
 
 
-KPIs: Total Revenue, Total Profit, Units Sold, Profit Margin
+KPIs: Total Revenue, Total Units Sold, Avg Price of each
 
-Cards: Total Revenue,
+Slicer:Categry wise,Country wise
 
-2️⃣ Sales Performance
-
-Column chart: Revenue by Vehicle Brand
-
+Sales Performance
+Column chart: Revenue by Category
 Matrix: Dealer vs Segment (Revenue, Units Sold)
 
-
+Total Sales by Deal size(Large,medium ,small)
+Donut chart:% of sales according to deal size
 
 Regional & Dealer Insights
+slicer: Sales by Country,City
 
-Map visual: Sales by Region or Dealer
-
-Table: Top 10 Dealers by Profit
-
-KPI: Region with highest sales growth
-
+Table: Total Sales Country wise ,category wise.
 
 
 💡 Insights & Findings (Example)
 
-SUVs and Sedans are the top-selling segments, contributing over 60% of total revenue.
+Classic cars and Vintage cars are the top-selling segments, contributing over  more than 60% of total revenue.
 
-Toyota and Ford consistently lead in both sales and profit.
-
-Q4 shows the highest sales each year — driven by festive discounts.
-
-Dealers in California and Texas report the largest revenue share.
-
-Average Profit Margin is around 14–18%, varying across vehicle types.
-
-High discounts slightly boost sales volume but reduce profit margins.
+Dealers in USA report the largest revenue share.
 
 📬 Business Impact
 
